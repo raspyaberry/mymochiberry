@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MochiBerry</title>
+    <meta name="description" content="MochiBerry - proyek open source. Kunjungi mymochiberry.localhost.cc" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>M</text></svg>" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fff7f9;
+        --fg: #2b1a20;
+        --muted: #7a5c66;
+        --accent: #e0447c;
+        --card: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1a1216;
+          --fg: #fbeef3;
+          --muted: #c9a9b6;
+          --accent: #ff7aa8;
+          --card: #241a1f;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: radial-gradient(circle at 20% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 45%), var(--bg);
+        color: var(--fg);
+      }
+      main {
+        width: min(560px, 100%);
+        background: var(--card);
+        border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+        border-radius: 20px;
+        padding: 40px 32px;
+        text-align: center;
+        box-shadow: 0 20px 60px color-mix(in srgb, var(--accent) 14%, transparent);
+      }
+      .mark {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 20px;
+        border-radius: 18px;
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        font-size: 30px;
+        color: #fff;
+        background: linear-gradient(135deg, var(--accent), #ffb36b);
+      }
+      h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+      p { margin: 0 0 24px; color: var(--muted); line-height: 1.6; }
+      a {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover { filter: brightness(1.08); }
+      footer { margin-top: 28px; font-size: 0.85rem; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark">M</div>
+      <h1>MochiBerry</h1>
+      <p>Proyek open source yang sedang dibangun. Situs resmi ini dilayani dari GitHub Pages.</p>
+      <a href="https://github.com/">Lihat di GitHub</a>
+      <footer>mymochiberry.localhost.cc</footer>
+    </main>
+  </body>
+</html>
