@@ -2,7 +2,7 @@
 
 Official site and project hub for **MochiBerry**.
 
-- Website: https://mymochiberry.localhost.cc
+- Website: https://www.mymochiberry.localhost.cc
 - Hosting: GitHub Pages (static, deployed via Actions)
 
 ## Struktur
@@ -19,7 +19,7 @@ mymochiberry/
 
 1. Buat repo `mymochiberry` di GitHub, lalu push folder ini ke branch `main`.
 2. Repo Settings -> Pages -> Build and deployment -> Source: **GitHub Actions**.
-3. Settings -> Pages -> Custom domain: `mymochiberry.localhost.cc`, lalu aktifkan **Enforce HTTPS** setelah sertifikat terbit.
+3. Settings -> Pages -> Custom domain: `www.mymochiberry.localhost.cc`, lalu aktifkan **Enforce HTTPS** setelah sertifikat terbit.
 4. Setiap push ke `main` akan otomatis deploy lewat workflow.
 
 ## DNS
@@ -30,10 +30,7 @@ mymochiberry/
 | A | @ | 185.199.109.153 |
 | A | @ | 185.199.110.153 |
 | A | @ | 185.199.111.153 |
-| AAAA | @ | 2606:50c0:8000::153 |
-| AAAA | @ | 2606:50c0:8001::153 |
-| AAAA | @ | 2606:50c0:8002::153 |
-| AAAA | @ | 2606:50c0:8003::153 |
+| CNAME | www | raspyaberry.github.io |
 
 ## Lisensi
 
